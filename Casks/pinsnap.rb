@@ -1,6 +1,6 @@
 cask "pinsnap" do
-  version "0.4.0"
-  sha256 "19f362e8694418d368ad93f20413b80a964796e1bfa46ba9cb46f8e502532b04"
+  version "0.4.1"
+  sha256 "9c0643fa2673d5d9b9b6ab033b57f977b9f3a4a58824616432ad2e478c89d92e"
 
   url "https://github.com/solarisbytes/PinSnap/releases/download/v#{version}/PinSnap-#{version}.zip"
   name "PinSnap"
